@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hide chart delayed D</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        min-width: 260px;
+        font: 13px/1.4 system-ui, -apple-system, sans-serif;
+        padding: 14px;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 14px;
+        font-weight: 650;
+      }
+      p {
+        margin: 0 0 12px;
+        opacity: 0.72;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .label {
+        font-weight: 600;
+      }
+      .switch {
+        position: relative;
+        width: 42px;
+        height: 24px;
+        flex: 0 0 auto;
+      }
+      .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+      }
+      .slider {
+        position: absolute;
+        inset: 0;
+        cursor: pointer;
+        background: #9aa0a6;
+        border-radius: 999px;
+        transition: background 0.15s ease;
+      }
+      .slider::before {
+        content: '';
+        position: absolute;
+        width: 18px;
+        height: 18px;
+        left: 3px;
+        top: 3px;
+        border-radius: 50%;
+        background: #fff;
+        transition: transform 0.15s ease;
+      }
+      .switch input:checked + .slider {
+        background: #1a73e8;
+      }
+      .switch input:checked + .slider::before {
+        transform: translateX(18px);
+      }
+      .hint {
+        margin-top: 10px;
+        font-size: 12px;
+        opacity: 0.65;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Hide chart delayed D</h1>
+    <p>Last-bar badge only. Watchlist D stays.</p>
+    <div class="row">
+      <span class="label" id="stateLabel">Hidden</span>
+      <label class="switch" title="Toggle hide chart delayed D">
+        <input type="checkbox" id="toggle" checked />
+        <span class="slider"></span>
+      </label>
+    </div>
+    <div class="hint">TradingView tabs reload when you toggle.</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

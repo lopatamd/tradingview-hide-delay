@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "TradingView Hide Chart Delayed D",
+  "version": "1.1.0",
+  "description": "Hides the delayed-data D badge stamped on the last bar of TradingView charts. Watchlist and details D badges stay visible.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Hide chart delayed D"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tradingview.com/*",
+        "https://*.tradingview.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.tradingview.com/*",
+        "https://*.tradingview.com/*"
+      ],
+      "js": ["page-hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
