@@ -5,11 +5,11 @@ Hides the orange delayed-data **D** stamped on the last bar of a TradingView cha
 Does **not** hide D badges in the watchlist or symbol details panel.
 
 ## Install (Chrome)
-
+0. Save the files in a folder called `hide-delayed-d` 
 1. Open `chrome://extensions`
 2. Enable **Developer mode**
 3. Click **Load unpacked**
-4. Select this folder: `hide-delayed-d`
+4. Select `hide-delayed-d`  folder
 5. Open or refresh a delayed chart (e.g. `OMXSTO:SAAB_B`)
 
 If you already loaded it, click **Reload** on the extension card after pulling updates.
